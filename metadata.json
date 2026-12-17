@@ -1,0 +1,6 @@
+{
+  "name": "Jadoogar Web",
+  "description": "جادوگر وب — استودیوی برندینگ، طراحی وب و مارکتینگ لوکس برای برندهای پیشرو.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
